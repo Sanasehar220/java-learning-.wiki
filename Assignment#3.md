@@ -10,7 +10,7 @@ extends object
 
 implements iterator<string>
 
-There are many others classes used in java for consol input.
+There are many others classes used in java for consol input:
 
 1:lang
 
