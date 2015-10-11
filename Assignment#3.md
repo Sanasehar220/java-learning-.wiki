@@ -1,7 +1,7 @@
 ## Q1:Java.util.scanner?
     A simple text scanner which can parse primitive type and string using regular expressions.
-Scanner break its input into tokens using a delimiter pattern,which by default matches whitespace.
-The resulting token may theb be converted into value of different type using the various next methods.
+   1:Scanner break its input into tokens using a delimiter pattern,which by default matches whitespace.
+   2:The resulting token may theb be converted into value of different type using the various next methods.
 # Class declaration:
 
 Public final class scanner
